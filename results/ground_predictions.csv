@@ -1,0 +1,15 @@
+ground,pred_pace_peak,rule_pace_peak,pred_spin_late,rule_spin_late,pred_cracking_late,rule_cracking_late,pred_seam_early,rule_seam_early
+Perth (WACA),7.76,8.64,2.99,1.99,7.51,9.68,4.18,4.02
+Brisbane,6.69,6.38,3.67,4.33,5.78,4.77,4.18,4.02
+MCG,6.0,6.17,5.51,5.72,4.32,3.97,4.17,4.02
+SCG,5.94,6.11,5.38,4.64,4.11,3.47,4.14,4.02
+Adelaide (Oval),5.43,5.6,6.43,6.52,2.94,2.19,4.17,4.02
+Wamberal,5.87,5.11,6.12,6.89,2.58,1.41,4.17,4.02
+Ranchi (Jharkhand),5.35,4.84,5.6,6.29,3.19,2.34,4.35,4.02
+South Africa (average),5.56,5.34,5.01,5.68,4.33,3.64,4.31,4.02
+England (clay soil),5.43,5.01,4.75,5.97,3.0,1.53,4.14,4.02
+England (BC soil),4.47,4.52,5.83,6.72,2.06,1.05,4.26,4.02
+England (OL soil),4.28,3.97,5.96,7.27,2.07,0.9,4.31,4.02
+Eden Gardens (Kolkata),5.36,4.57,5.84,6.43,2.94,2.23,4.36,4.02
+Cuttack (Barabati),6.52,6.1,3.71,4.06,5.82,5.21,4.33,4.02
+Wankhede (Mumbai),4.09,3.59,9.15,10.0,1.46,0.4,4.33,4.02
