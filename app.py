@@ -89,7 +89,7 @@ with st.sidebar:
     with st.expander('What this tool is built on, and its limits'):
         st.markdown(
             '- Rules from a research review of Test pitches, mostly international-level.\n'
-            '- Soil data for 13 named grounds; other places use country-level ranges.\n'
+            '- Real soil data from various grounds; other places use country-level ranges.\n'
             '- Scores are **relative estimates**, not measurements, and are not match results.\n'
             '- Not modeled: boundary size, wind, slopes, the ball, the opposition, and team strengths.\n'
             '- At club, school, or amateur level, treat the estimates as less reliable.')

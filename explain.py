@@ -10,7 +10,7 @@ PRETTY = {'ca_mg': 'calcium/magnesium ratio', 'esp': 'sodium level (ESP)', 'gras
           'start_moisture': 'starting moisture', 'evaporation': 'climate dryness (1-10 scale)'}
 
 
-def why_lines(result, limit=6, tags=False, sources=False, skip=()):
+def why_lines(result, limit=6, tags=False, sources=False, skip=(), as_pairs=False):
     """Mechanisms (the science) behind the prediction. Facts the user gave come first.
     A mechanism based on an assumed value is shown only if at least 80% of the 300
     plausible values would trigger it, and it is marked as assumed."""
@@ -37,9 +37,11 @@ def why_lines(result, limit=6, tags=False, sources=False, skip=()):
             text = '[%s] %s' % (r['outcome'], text)
         if sources:
             text += ' (%s)' % r['source']
-        found.append((ORDER[how], text + note))
+        found.append((ORDER[how], text + note, r['source']))
     found.sort(key=lambda x: x[0])
-    return [line for _, line in found[:limit]]
+    if as_pairs:
+        return [(t, s) for _, t, s in found[:limit]]
+    return [t for _, t, _s in found[:limit]]
 
 
 def strategy_lines(result, weather, sources=False, fmt=None, time_of_day=None, season=None, skip=()):
